@@ -1,5 +1,3 @@
-# Getting Started
-
 The library structure is separeted in two modules to keep the boilerplate code needed to communicate with the server
 away from the view customization and the messages threatment.
 
